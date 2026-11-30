@@ -1,0 +1,29 @@
+{"name": "crm_list_customers", "args": {"filter": null, "page_size": 100, "cursor": null}, "result_chars": 35203}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": null}, "result_chars": 46698}
+{"name": "slack_list_channels", "args": {"page_size": 100}, "result_chars": 31}
+{"name": "crm_list_customers", "args": {"filter": {"region": "EMEA", "tier": "gold"}, "page_size": 100, "cursor": null}, "result_chars": 6694}
+{"name": "support_list_tickets", "args": {"filter": {"customer_id": "cus_117"}, "page_size": 100, "cursor": null}, "result_chars": 5213}
+{"name": "support_list_tickets", "args": {"filter": {"customer_id": "cus_120"}, "page_size": 100, "cursor": null}, "result_chars": 1897}
+{"name": "support_list_tickets", "args": {"filter": {"customer_id": "cus_123"}, "page_size": 100, "cursor": null}, "result_chars": 3312}
+{"name": "support_list_tickets", "args": {"filter": {"customer_id": "cus_135"}, "page_size": 100, "cursor": null}, "result_chars": 4204}
+{"name": "support_list_tickets", "args": {"filter": {"customer_id": "cus_144"}, "page_size": 100, "cursor": null}, "result_chars": 4207}
+{"name": "support_list_tickets", "args": {"filter": {"customer_id": "cus_147"}, "page_size": 100, "cursor": null}, "result_chars": 3323}
+{"name": "support_list_tickets", "args": {"filter": {"customer_id": "cus_150"}, "page_size": 100, "cursor": null}, "result_chars": 1423}
+{"name": "support_list_tickets", "args": {"filter": {"customer_id": "cus_154"}, "page_size": 100, "cursor": null}, "result_chars": 4273}
+{"name": "support_list_tickets", "args": {"filter": {"customer_id": "cus_171"}, "page_size": 100, "cursor": null}, "result_chars": 2850}
+{"name": "support_list_tickets", "args": {"filter": {"customer_id": "cus_219"}, "page_size": 100, "cursor": null}, "result_chars": 967}
+{"name": "support_list_tickets", "args": {"filter": {"customer_id": "cus_232"}, "page_size": 100, "cursor": null}, "result_chars": 1950}
+{"name": "support_list_tickets", "args": {"filter": {"customer_id": "cus_241"}, "page_size": 100, "cursor": null}, "result_chars": 4238}
+{"name": "support_list_tickets", "args": {"filter": {"customer_id": "cus_254"}, "page_size": 100, "cursor": null}, "result_chars": 1475}
+{"name": "support_list_tickets", "args": {"filter": {"customer_id": "cus_267"}, "page_size": 100, "cursor": null}, "result_chars": 978}
+{"name": "support_list_tickets", "args": {"filter": {"customer_id": "cus_291"}, "page_size": 100, "cursor": null}, "result_chars": 2859}
+{"name": "support_list_tickets", "args": {"filter": {"customer_id": "cus_314"}, "page_size": 100, "cursor": null}, "result_chars": 1458}
+{"name": "support_list_tickets", "args": {"filter": {"customer_id": "cus_320"}, "page_size": 100, "cursor": null}, "result_chars": 963}
+{"name": "support_list_tickets", "args": {"filter": {"customer_id": "cus_322"}, "page_size": 100, "cursor": null}, "result_chars": 1923}
+{"name": "support_list_tickets", "args": {"filter": {"customer_id": "cus_328"}, "page_size": 100, "cursor": null}, "result_chars": 2363}
+{"name": "slack_search_messages", "args": {"query": "in:support-leads"}, "result_chars": 31}
+{"name": "slack_search_messages", "args": {"query": "support"}, "result_chars": 31}
+{"name": "docs_list_documents", "args": {"page_size": 50}, "result_chars": 31}
+{"name": "crm_list_customers", "args": {"filter": null, "page_size": 100, "cursor": "100"}, "result_chars": 35098}
+{"name": "crm_list_customers", "args": {"filter": null, "page_size": 100, "cursor": "200"}, "result_chars": 14103}
+{"name": "slack_post_message", "args": {"channel": "support-leads", "text": "*Open Support Tickets \u2014 Gold-Tier EMEA Customers (19 customers)*\n\n\u2022 *Urgent:* 7\n\u2022 *High:* 7\n\u2022 *Medium:* 7\n\u2022 *Low:* 8\n\n*Total Open:* 29"}, "result_chars": 39}

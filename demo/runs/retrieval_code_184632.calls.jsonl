@@ -1,0 +1,43 @@
+{"name": "crm_list_customers", "args": {"filter": null, "page_size": 100, "cursor": null}, "result_chars": 35203}
+{"name": "crm_list_customers", "args": {"filter": null, "page_size": 100, "cursor": "100"}, "result_chars": 35098}
+{"name": "crm_list_customers", "args": {"filter": null, "page_size": 100, "cursor": "200"}, "result_chars": 14103}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": null}, "result_chars": 46698}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "100"}, "result_chars": 46645}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "200"}, "result_chars": 46484}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "300"}, "result_chars": 46464}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "400"}, "result_chars": 46695}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "500"}, "result_chars": 46748}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "600"}, "result_chars": 46705}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "700"}, "result_chars": 46869}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "800"}, "result_chars": 46882}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "900"}, "result_chars": 46632}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "1000"}, "result_chars": 46617}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "1100"}, "result_chars": 46597}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "1200"}, "result_chars": 46626}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "1300"}, "result_chars": 46811}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "1400"}, "result_chars": 46493}
+{"name": "crm_list_customers", "args": {"filter": null, "page_size": 100, "cursor": null}, "result_chars": 35203}
+{"name": "crm_list_customers", "args": {"filter": null, "page_size": 100, "cursor": "100"}, "result_chars": 35098}
+{"name": "crm_list_customers", "args": {"filter": null, "page_size": 100, "cursor": "200"}, "result_chars": 14103}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": null}, "result_chars": 46698}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "100"}, "result_chars": 46645}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "200"}, "result_chars": 46484}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "300"}, "result_chars": 46464}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "400"}, "result_chars": 46695}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "500"}, "result_chars": 46748}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "600"}, "result_chars": 46705}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "700"}, "result_chars": 46869}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "800"}, "result_chars": 46882}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "900"}, "result_chars": 46632}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "1000"}, "result_chars": 46617}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "1100"}, "result_chars": 46597}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "1200"}, "result_chars": 46626}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "1300"}, "result_chars": 46811}
+{"name": "support_list_tickets", "args": {"filter": null, "page_size": 100, "cursor": "1400"}, "result_chars": 46493}
+{"name": "support_list_tickets", "args": {"filter": {"status": "open"}, "page_size": 100, "cursor": null}, "result_chars": 46538}
+{"name": "support_list_tickets", "args": {"filter": {"status": "open"}, "page_size": 100, "cursor": "100"}, "result_chars": 46456}
+{"name": "support_list_tickets", "args": {"filter": {"status": "open"}, "page_size": 100, "cursor": "200"}, "result_chars": 46698}
+{"name": "support_list_tickets", "args": {"filter": {"status": "open"}, "page_size": 100, "cursor": "300"}, "result_chars": 46463}
+{"name": "support_list_tickets", "args": {"filter": {"status": "open"}, "page_size": 100, "cursor": "400"}, "result_chars": 45098}
+{"name": "crm_list_customers", "args": {"filter": {"tier": "gold", "region": "EMEA"}, "page_size": 100, "cursor": null}, "result_chars": 6694}
+{"name": "slack_post_message", "args": {"channel": "support-leads", "text": "Open support tickets from gold-tier EMEA customers (Total: 29):\n\u2022 Urgent: 7\n\u2022 High: 7\n\u2022 Medium: 7\n\u2022 Low: 8"}, "result_chars": 39}

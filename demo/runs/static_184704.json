@@ -1,0 +1,619 @@
+{
+  "summary": {
+    "mode": "static",
+    "model": "gemini-4-hydrogen",
+    "turns": 6,
+    "wall_s": 74.8,
+    "api_calls_run": 34,
+    "input": 563592,
+    "cached": 419481,
+    "output": 1391,
+    "thought": 11189,
+    "tool_use": 0,
+    "cost_usd": 0.342,
+    "expected": {
+      "low": 8,
+      "medium": 7,
+      "high": 7,
+      "urgent": 7
+    },
+    "posted": "*Open Support Tickets \u2014 Gold-Tier EMEA Customers* (19 customers)\n\u2022 *Total open tickets:* 29\n\u2022 *Urgent:* 7\n\u2022 *High:* 7\n\u2022 *Medium:* 7\n\u2022 *Low:* 8",
+    "correct_counts_posted": true
+  },
+  "transcript": [
+    {
+      "turn": 0,
+      "usage": {
+        "initial_input_tokens": 26101,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 26101
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 92
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 26101,
+        "total_output_tokens": 92,
+        "total_thought_tokens": 75,
+        "total_tokens": 26268,
+        "total_tool_use_tokens": 0
+      },
+      "steps": [
+        {
+          "signature": "EtcDCtQDAWkUfRO+91So2HYmCvqsG3pLICicFivhdFD6YNJ0wTaeKoC0OP2mNaRCxVPySZQogLsOi9Oj/onokq9QBHI+kRHEnFBNpUAsPXbqhwYug69pVfjNa1HTgoknuLSXctv3ytCPEM2gfh0LGLjoMb/Rv3vvEIj05flPa1qt6kamX5g82ftrG8KHrSlGPPG/vNmXgOFaEo5KlOKHthWmQtX8acUGw+l8hD/UCoqw1YSThbWMu7OR84YJ6Wzw2Ti+9B8XG8S6XGvC+pFdJh8gsGNquZ7ZHUU9Csz5NNSSBXtW0iPtA0pXA0DMl6X93G5V20ZRYh+4aJS95J+UYA653aAj238EZvazq6byCQZhYXIF+RKFbulaB25IqxODtYfiONz26iLpHwRq5qvknVlae4VmwWtVtyW1hrqoZ9Xy8DO1E4zZJe3GQB0VrXRAH2qlW41rVsXVK1dwmV2zwBVBN9rie4tCi4S3m0/u0qCEVkYKfxldnYHW1/ynqrfFHthfcZCCVJ3MKJIi5pfEwRiPju1vl8q+JgygaFJvDQg+EbP4SR/JuLDVt7qRGXNh34tNSWgcB6KXCxXi45EeYQvzgcCRO6AH5ew9i6IlRrXHMUm+gcaeToNf",
+          "type": "thought"
+        },
+        {
+          "arguments": {
+            "page_size": 100
+          },
+          "id": "call_14755455901185690573",
+          "name": "crm_list_customers",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "page_size": 100
+          },
+          "id": "call_14755455901185689618",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "page_size": 100
+          },
+          "id": "call_14755455901185688663",
+          "name": "slack_list_channels",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "page_size": 100
+          },
+          "id": "call_14755455901185687708",
+          "name": "billing_list_customers",
+          "type": "function_call"
+        }
+      ]
+    },
+    {
+      "turn": 1,
+      "usage": {
+        "cached_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 26102
+          }
+        ],
+        "initial_input_tokens": 49031,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 49031
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 156
+          }
+        ],
+        "total_cached_tokens": 26102,
+        "total_input_tokens": 49031,
+        "total_output_tokens": 156,
+        "total_thought_tokens": 350,
+        "total_tokens": 49537,
+        "total_tool_use_tokens": 0
+      },
+      "steps": [
+        {
+          "signature": "Ep8KCpwKAWkUfRPl4rQrUEf/QGaKUGjuQPX8HuNnehPVwvqzUB92vkTb5h/KlUO0Yv+3/yHtDHrNWg5lW68vtl/CqDkZrnmQottnrI38j2v2DzvAcMoACgbnfz37uMwhrFXYTyYzI0EKj98KKQ4sgcgN+ftc1m6BV8D0t6lpxmUYoKacnRLDpgIqvz09vD8e1Y1mc5wOHlmyMJYl/LJZMLqE/puGirvBH2GCa2Wm86v2bLVKqkCJR2C3qEdT6c+JBt7Aul9uhXU9pAi6mOUyKwUN3Sx/TwL4I9dKSV7+b6ndsPDptEX6MPqxJ4ThHtrp9bdQwTMu0iyBQnSeM/0kL1q+tuEto1hkhpz2L4aXLZq7nUR56PVqsLxXY88/2kLF1jv7y757nGGsoIcXO6E1qSjM/f4b0jfVDGSyNtHNAARIDNR/vwSI8cvT1hEwcwe/ZFD7sWFRHnPoWWqOpluNkA6Dei3CLYdOUfe0InzXjiuCT41HG91rZlLwVyKLy+Q6d7VjndF6O74H8Cf70cDlRy+LTMfDuKPWxZhJgsfRHWWP/I2JcL9BNtijmi5OjuizX3MsSGe9Uu2LZELKWDo+i6fefjxk1GWpA4M8/0SgzTiqmgTe3H+wLKZFz3++pVIn4vzWU768V6WH1YchMQcPB/bfue38d/6cpRA0PqKucm6CJLlzxuM0n+fpw/TezPAepwrPMbLjQ38NnNSBPn07XxzUuuSo0lvgC8yAzchCUGxtjDepBpzn1ZykYV7nZ7V18e70Jtm/GoW1+4z9i51ZxI9KOVCjaVBPxT31LXkp1vByKz4k0Ufma0MX3SjmUdH9CVI8b0Cpm7H+/fW5/KC8nV1VHMMGygclXmUa9rRVSBAYXU880FAD1DXeVh6Si/kMkJT6dk+5c5CbbSkOHd3jPBAmE/VZk8HAZKU/yTszHNIV2EveivmVAMF9aHa58Lnf/DVIOLYRpEAkdkzke5BtIbAcp2PCqO9ggrUfDNpVt/VUAUaedS/wRYcSyjfv1sKf2PIJy7anTTFDYf96vwYHEQ9MKsidoEIQoJHfQ+ObRqNWgVZwdBX3zz1T8d0i5QIOvfPXij3Vfyn9lQ7mR9K8kTPHA5cwSYSfSSRcxab6HRJgbFPc8LRi9f0XroH2kX/MwRwexiJhOoeeWtIKTsWNbaFSTwrumr8XNPpTvihD0XGVSgAH9E80RbDha8BSl1DlAP9JcJbwbvBLDIZVTR5JTYVeHNIlZh2PTudzJfpkuzmqQFWWRNI7q12cYLRrySpK0Tpn3ceNLFFM9FVYO8xdaCJiljXMkPexrE/fO2MQFwBOsKz29TYEcgmcJAsoMrKQSgS1JjlXHqj9taDefHRpNZvnHPLqFbPg6hxUKOdBJT9Bwe94f0lgnhvwoTqBz/8ALv7tsFFSdkcRZEVZ6VwfJsWDKhGkH3wqxWwdEHcT7t5VcRxmg56jPGoXdA0UdCERpIHrHAnOzNc8CzM5nr99tN5lBCiPKIqcnHRqh4KAX8V3fYw0+BjrdVgMel+k68jlO8lYXJdvWdr46zmIMiupWisfxsIikLqcxHjyPZaeaPtiSVtfIbAZnmdJ4F27vfXpoc0xZVNSR8QG4jUeyapTcTdD3RPVzTRsJABvXQH05Vm/i+i/6RBYrwxdEohxB9+20CelO+91wLyCY0UoDFI+Oj1sa7g2URnvZmOtq/BUS8qJ+EiQaiiTIyWC3rbEIi7tP2qqknyUr43QHhgWLTOwf0tp",
+          "type": "thought"
+        },
+        {
+          "arguments": {
+            "cursor": "100",
+            "page_size": 100
+          },
+          "id": "call_2697258754255768501",
+          "name": "crm_list_customers",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "cursor": "200",
+            "page_size": 100
+          },
+          "id": "call_2697258754255768160",
+          "name": "crm_list_customers",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "region": "EMEA",
+              "tier": "gold"
+            },
+            "page_size": 100
+          },
+          "id": "call_2697258754255767819",
+          "name": "crm_list_customers",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_2697258754255767478",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "count": 10,
+            "query": "support"
+          },
+          "id": "call_2697258754255767137",
+          "name": "slack_search_messages",
+          "type": "function_call"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "usage": {
+        "cached_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 49001
+          }
+        ],
+        "initial_input_tokens": 78754,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 78754
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 179
+          }
+        ],
+        "total_cached_tokens": 49001,
+        "total_input_tokens": 78754,
+        "total_output_tokens": 179,
+        "total_thought_tokens": 928,
+        "total_tokens": 79861,
+        "total_tool_use_tokens": 0
+      },
+      "steps": [
+        {
+          "signature": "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",
+          "type": "thought"
+        },
+        {
+          "arguments": {
+            "cursor": "100",
+            "filter": {
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_5264767909204287771",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "cursor": "200",
+            "filter": {
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_5264767909204288692",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "cursor": "300",
+            "filter": {
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_5264767909204289613",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "cursor": "400",
+            "filter": {
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_5264767909204290534",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "query": "support tickets gold EMEA"
+          },
+          "id": "call_5264767909204291455",
+          "name": "docs_search_documents",
+          "type": "function_call"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "usage": {
+        "cached_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 78724
+          }
+        ],
+        "initial_input_tokens": 127128,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 127128
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 802
+          }
+        ],
+        "total_cached_tokens": 78724,
+        "total_input_tokens": 127128,
+        "total_output_tokens": 802,
+        "total_thought_tokens": 8549,
+        "total_tokens": 136479,
+        "total_tool_use_tokens": 0
+      },
+      "steps": [
+        {
+          "signature": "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",
+          "type": "thought"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "customer_id": "cus_117",
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_4277558260760002914",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "customer_id": "cus_120",
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_4277558260760005105",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "customer_id": "cus_123",
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_4277558260760003200",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "customer_id": "cus_135",
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_4277558260760005391",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "customer_id": "cus_144",
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_4277558260760003486",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "customer_id": "cus_147",
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_4277558260760005677",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "customer_id": "cus_150",
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_4277558260760003772",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "customer_id": "cus_154",
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_4277558260760005963",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "customer_id": "cus_171",
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_4277558260760004058",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "customer_id": "cus_219",
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_4277558260760006249",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "customer_id": "cus_232",
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_4277558260760004344",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "customer_id": "cus_241",
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_4277558260760006535",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "customer_id": "cus_254",
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_4277558260760004630",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "customer_id": "cus_267",
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_4277558260760002725",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "customer_id": "cus_291",
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_4277558260760004916",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "customer_id": "cus_314",
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_4277558260760003011",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "customer_id": "cus_320",
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_4277558260760005202",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "customer_id": "cus_322",
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_4277558260760003297",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        },
+        {
+          "arguments": {
+            "filter": {
+              "customer_id": "cus_328",
+              "status": "open"
+            },
+            "page_size": 100
+          },
+          "id": "call_4277558260760005488",
+          "name": "support_list_tickets",
+          "type": "function_call"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "usage": {
+        "cached_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 127098
+          }
+        ],
+        "initial_input_tokens": 140605,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 140605
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 86
+          }
+        ],
+        "total_cached_tokens": 127098,
+        "total_input_tokens": 140605,
+        "total_output_tokens": 86,
+        "total_thought_tokens": 1234,
+        "total_tokens": 141925,
+        "total_tool_use_tokens": 0
+      },
+      "steps": [
+        {
+          "signature": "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",
+          "type": "thought"
+        },
+        {
+          "arguments": {
+            "channel": "support-leads",
+            "text": "*Open Support Tickets \u2014 Gold-Tier EMEA Customers* (19 customers)\n\u2022 *Total open tickets:* 29\n\u2022 *Urgent:* 7\n\u2022 *High:* 7\n\u2022 *Medium:* 7\n\u2022 *Low:* 8"
+          },
+          "id": "call_13014257833635573082",
+          "name": "slack_post_message",
+          "type": "function_call"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "usage": {
+        "cached_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 138556
+          }
+        ],
+        "initial_input_tokens": 141973,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 141973
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 76
+          }
+        ],
+        "total_cached_tokens": 138556,
+        "total_input_tokens": 141973,
+        "total_output_tokens": 76,
+        "total_thought_tokens": 53,
+        "total_tokens": 142102,
+        "total_tool_use_tokens": 0
+      },
+      "steps": [
+        {
+          "signature": "ErMCCrACAWkUfRMy3Io+/o9Q0KhNGu4bO/fU6MYLdyTfy0M+ODM8h6FC9vUABI7VCyNk40QI9UQ6xtZmDCzWKCjdKrkvCY9SALpJCujJwEUGHlsFAtJm5ai9uk60/2zS0uMFm110oodkXjR3jLnUdQ5iW7xhuzjrey3CVnerLhFoe/7+bdBz7AGDc1AoEmbUZ60q0hlnTVPOM7mUmo8Ij9FI7H+PoYDG+KZ4wKtS7vjzzyS4q1zmOZDwnxv/BOCvwzsC26Oua4UQvePazuF6gyj98xkwPM4Q+MMTe4xXUbqoOd3CjFuUVexTgWdcojDdEzg1tGmZjrbHP1flGPAm2Gc1whmTZ7BW09h2NQ0upgUH4htE0YqJue3fw/jfrRSwl8Iqsv2qxcJEIdWohw3cJI8fpf8Fvg==",
+          "type": "thought"
+        },
+        {
+          "content": [
+            {
+              "text": "There are **29 open support tickets** across our 19 gold-tier EMEA customers, broken down by priority as follows:\n\n- **Urgent:** 7\n- **High:** 7\n- **Medium:** 7\n- **Low:** 8\n\nThese counts have been posted to the `#support-leads` Slack channel.",
+              "type": "text"
+            }
+          ],
+          "type": "model_output"
+        }
+      ]
+    }
+  ]
+}
